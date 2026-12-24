@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raden Aryo Dwiputra Permana — Industrial Informatics &amp; Automation Engineering</title>
+  <meta name="description" content="Portfolio of Raden Aryo Dwiputra Permana — Industrial Informatics &amp; Automation Engineering student at Politeknik Manufaktur Negeri Bandung. PLC, HMI, SCADA, IIoT, Embedded Systems, Python, Laravel, Kotlin, and Applied AI." />
+  <meta name="theme-color" content="#050304" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <!-- Open Graph / Twitter Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://subekmorningstar.github.io/" />
+  <meta property="og:title" content="Raden Aryo Dwiputra Permana — Industrial Informatics &amp; Automation Engineering" />
+  <meta property="og:description" content="Industrial automation (PLC, HMI, SCADA, IIoT), embedded systems, backend/web development, and applied AI portfolio." />
+  <meta property="og:image" content="https://subekmorningstar.github.io/assets/img/profile.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Raden Aryo Dwiputra Permana — Portfolio" />
+  <meta name="twitter:description" content="Industrial Informatics &amp; Automation Engineering Student at Politeknik Manufaktur Negeri Bandung." />
+  <meta name="twitter:image" content="https://subekmorningstar.github.io/assets/img/profile.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Molten Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Infernal Metal Glassmorphism Backdrop -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <!-- Multi-Layer Parallax: Lucifer Reference Artwork -->
+    <div class="lucifer-parallax-stage" id="lucifer-parallax" aria-hidden="true">
+      <div class="lucifer-layer lucifer-layer-halo" data-parallax-depth="0.06">
+        <div class="lucifer-aura-ring"></div>
+        <svg viewBox="0 0 920 620" fill="none">
+          <circle cx="460" cy="285" r="248" stroke="rgba(251,191,36,0.2)" stroke-width="1.5" stroke-dasharray="16 10"/>
+          <circle cx="460" cy="285" r="218" stroke="rgba(249,115,22,0.24)" stroke-width="1.2"/>
+          <circle cx="460" cy="285" r="190" fill="rgba(180,83,9,0.08)" stroke="rgba(239,68,68,0.2)" stroke-width="1"/>
+          <path d="M460 12 L470 58 L460 44 L450 58 Z M202 285 L248 275 L234 285 L248 295 Z M718 285 L672 275 L686 285 L672 295 Z" fill="rgba(251,191,36,0.34)"/>
+        </svg>
+      </div>
+      <div class="lucifer-layer lucifer-layer-angel" data-parallax-depth="0.15">
+        <div class="lucifer-art-wrap">
+          <img class="lucifer-ref-img" src="assets/img/lucifer-ref.webp" alt="" loading="eager" decoding="async" />
+          <div class="lucifer-halo-glint"></div>
+        </div>
+      </div>
+      <div class="lucifer-layer lucifer-layer-chains" data-parallax-depth="0.26">
+        <svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" fill="none">
+          <g stroke="rgba(214,204,194,0.22)" stroke-width="2">
+            <path d="M74 -20 V300 M1126 -20 V340" stroke-dasharray="14 8"/>
+          </g>
+          <g fill="#fbbf24" opacity="0.52">
+            <path d="M126 168 L131 178 L126 188 L121 178 Z"/>
+            <path d="M1074 224 L1079 234 L1074 244 L1069 234 Z"/>
+            <path d="M518 112 L523 122 L518 132 L513 122 Z"/>
+            <path d="M644 486 L648 494 L644 502 L640 494 Z"/>
+          </g>
+          <g fill="#ef4444" opacity="0.55">
+            <path d="M210 510 L214 518 L210 526 L206 518 Z"/>
+            <path d="M990 468 L995 478 L990 488 L985 478 Z"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="grid-overlay"></div>
+    <div class="noise-overlay"></div>
+    <div class="vignette-overlay"></div>
+    <canvas class="ember-canvas" id="ember-canvas"></canvas>
+  </div>
+
+  <!-- Floating Obsidian Glass Navbar -->
+  <header class="navbar-wrap">
+    <nav class="navbar glass-surface" aria-label="Primary navigation">
+      <a href="#hero" class="brand" aria-label="Raden Aryo Home">
+        <span class="brand-mark">RA</span>
+        <span class="brand-text">Raden Aryo</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" data-section="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#projects" data-section="projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#achievements" data-section="achievements" data-i18n="nav.achievements">Achievements</a></li>
+        <li><a href="#organization" data-section="organization" data-i18n="nav.organization">Organization</a></li>
+        <li><a href="#work-experience" data-section="work-experience" data-i18n="nav.work">Work</a></li>
+        <li><a href="#gallery" data-section="gallery" data-i18n="nav.gallery">Gallery</a></li>
+        <li><a href="#contact" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-btn" id="lang-toggle" type="button" aria-label="Switch language" title="Switch language (EN / ID)">
+          <span class="lang-opt" data-lang-opt="en">EN</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang-opt="id">ID</span>
+        </button>
+
+        <div class="cv-dropdown" id="cv-dropdown">
+          <button class="btn btn-sm btn-primary" id="cv-menu-btn" type="button" aria-expanded="false" aria-haspopup="menu">
+            <span>CV</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="cv-menu glass-surface" id="cv-menu" role="menu">
+            <a href="#" id="nav-cv-en" download role="menuitem">
+              <span data-i18n="cv.en">Download CV (EN)</span>
+              <span class="mono-tag">PDF</span>
+            </a>
+            <a href="#" id="nav-cv-id" download role="menuitem">
+              <span data-i18n="cv.id">Download CV (ID)</span>
+              <span class="mono-tag">PDF</span>
+            </a>
+          </div>
+        </div>
+
+        <button class="icon-btn mobile-toggle" id="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero container">
+      <div class="masthead mono" aria-hidden="true">
+        <span data-i18n="hero.mastLeft">VOL. I // BANDUNG FORGE</span>
+        <span class="masthead-rule"></span>
+        <span data-i18n="hero.mastRight">INDUSTRIAL &amp; SOFTWARE CHRONICLE</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy reveal is-visible">
+          <div class="status-pill glass-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="hero-status" data-i18n="hero.status">Open to Internships · Bandung, Indonesia</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-name">Raden Aryo Dwiputra Permana</h1>
+
+          <div class="role-ticker" aria-live="polite">
+            <span class="role-prefix mono">†</span>
+            <span class="role-text" id="role-text">Industrial Automation</span>
+            <span class="caret" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-summary" id="hero-summary"></p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero.explore">Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#" id="hero-cv-en" class="btn btn-glass" download>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>CV (EN)</span>
+            </a>
+            <a href="#" id="hero-cv-id" class="btn btn-glass" download>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>CV (ID)</span>
+            </a>
+          </div>
+
+          <div class="social-row" id="hero-socials" aria-label="Social links"></div>
+        </div>
+
+        <div class="hero-visual reveal is-visible">
+          <div class="portrait-stage" id="portrait-stage">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-sigil" aria-hidden="true">
+              <svg viewBox="0 0 360 360" fill="none">
+                <circle cx="180" cy="180" r="168" stroke="rgba(239,68,68,0.22)" stroke-width="1" stroke-dasharray="6 10" />
+                <circle cx="180" cy="180" r="154" stroke="rgba(249,115,22,0.16)" stroke-width="1" />
+                <path d="M180 4 L186 22 L180 18 L174 22 Z M180 356 L186 338 L180 342 L174 338 Z M4 180 L22 174 L18 180 L22 186 Z M356 180 L338 174 L342 180 L338 186 Z" fill="rgba(239,68,68,0.45)" />
+              </svg>
+            </div>
+
+            <!-- Engraved Medieval Skull + Crossed Morningstars Crest -->
+            <div class="portrait-crest" aria-hidden="true">
+              <svg viewBox="0 0 220 96" fill="none">
+                <defs>
+                  <linearGradient id="ironCrest" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#e7e5e4" />
+                    <stop offset="55%" stop-color="#8b827d" />
+                    <stop offset="100%" stop-color="#3f161b" />
+                  </linearGradient>
+                  <linearGradient id="boneCrest" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f5efe6" />
+                    <stop offset="60%" stop-color="#b8aba2" />
+                    <stop offset="100%" stop-color="#5c3638" />
+                  </linearGradient>
+                </defs>
+                <!-- Left Crossed Morningstar -->
+                <g stroke="url(#ironCrest)" stroke-linecap="round">
+                  <line x1="28" y1="84" x2="178" y2="20" stroke-width="3.2" opacity="0.72" />
+                  <circle cx="38" cy="79" r="3.5" fill="#7f1d1d" stroke="#ef4444" stroke-width="1" />
+                  <g transform="translate(178 20)">
+                    <circle r="10.5" fill="#2a1114" stroke="url(#ironCrest)" stroke-width="1.6" />
+                    <path d="M0 -18 L2.6 -10 L-2.6 -10 Z M0 18 L2.6 10 L-2.6 10 Z M-18 0 L-10 2.6 L-10 -2.6 Z M18 0 L10 2.6 L10 -2.6 Z M12.5 -12.5 L6 -9 L9 -6 Z M-12.5 -12.5 L-9 -6 L-6 -9 Z M12.5 12.5 L9 6 L6 9 Z M-12.5 12.5 L-6 9 L-9 6 Z" fill="url(#ironCrest)" />
+                    <circle r="2.6" fill="#f97316" opacity="0.85" />
+                  </g>
+                </g>
+                <!-- Right Crossed Morningstar -->
+                <g stroke="url(#ironCrest)" stroke-linecap="round">
+                  <line x1="192" y1="84" x2="42" y2="20" stroke-width="3.2" opacity="0.72" />
+                  <circle cx="182" cy="79" r="3.5" fill="#7f1d1d" stroke="#ef4444" stroke-width="1" />
+                  <g transform="translate(42 20)">
+                    <circle r="10.5" fill="#2a1114" stroke="url(#ironCrest)" stroke-width="1.6" />
+                    <path d="M0 -18 L2.6 -10 L-2.6 -10 Z M0 18 L2.6 10 L-2.6 10 Z M-18 0 L-10 2.6 L-10 -2.6 Z M18 0 L10 2.6 L10 -2.6 Z M12.5 -12.5 L6 -9 L9 -6 Z M-12.5 -12.5 L-9 -6 L-6 -9 Z M12.5 12.5 L9 6 L6 9 Z M-12.5 12.5 L-6 9 L-9 6 Z" fill="url(#ironCrest)" />
+                    <circle r="2.6" fill="#f97316" opacity="0.85" />
+                  </g>
+                </g>
+                <!-- Crowned Medieval Skull -->
+                <g transform="translate(110 46)">
+                  <!-- Iron Crown -->
+                  <path d="M-21 -18 L-17 -33 L-8 -23 L0 -37 L8 -23 L17 -33 L21 -18 Z" fill="#2b0c10" stroke="url(#ironCrest)" stroke-width="1.4" stroke-linejoin="round" />
+                  <circle cx="0" cy="-26" r="2.1" fill="#f97316" />
+                  <!-- Cranium & Cheekbones -->
+                  <path d="M-22 -2 C-24 -22 -14 -28 0 -28 C14 -28 24 -22 22 -2 C21 8 15 12 13 18 L11 26 L-11 26 L-13 18 C-15 12 -21 8 -22 -2 Z" fill="url(#boneCrest)" stroke="#1a0609" stroke-width="1.5" />
+                  <!-- Brow ridge shadow -->
+                  <path d="M-16 -6 Q0 -11 16 -6" stroke="#240b0e" stroke-width="2" fill="none" stroke-linecap="round" />
+                  <!-- Eye Sockets + Glowing Embers -->
+                  <ellipse cx="-8.5" cy="1" rx="5.2" ry="4.5" fill="#0d0305" />
+                  <ellipse cx="8.5" cy="1" rx="5.2" ry="4.5" fill="#0d0305" />
+                  <circle class="skull-eye" cx="-8.5" cy="1" r="2.1" fill="#ef4444" />
+                  <circle class="skull-eye" cx="8.5" cy="1" r="2.1" fill="#ef4444" />
+                  <!-- Nasal Cavity -->
+                  <path d="M0 5 L3.2 12 L0 10.8 L-3.2 12 Z" fill="#0d0305" />
+                  <!-- Teeth -->
+                  <path d="M-7 19 H7 M-4.5 16 V25 M0 16 V25 M4.5 16 V25" stroke="#1e070a" stroke-width="1.4" />
+                </g>
+              </svg>
+            </div>
+
+            <!-- Hanging Forged Iron Chains -->
+            <div class="portrait-chain chain-left" aria-hidden="true"></div>
+            <div class="portrait-chain chain-right" aria-hidden="true"></div>
+
+            <div class="portrait-card glass-card">
+              <div class="portrait-frame">
+                <img id="hero-photo" src="assets/img/profile.webp" alt="Portrait of Raden Aryo Dwiputra Permana" loading="eager" />
+                <div class="portrait-sheen" aria-hidden="true"></div>
+              </div>
+              <div class="portrait-meta">
+                <div class="portrait-id">
+                  <span class="mono-label">POLMAN BANDUNG · D4 TRII</span>
+                  <span class="live-indicator"><span class="pulse-dot sm"></span>2024–2028</span>
+                </div>
+                <button class="dossier-trigger" id="profile-dossier-btn" type="button" aria-haspopup="dialog" aria-controls="dossier-modal">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+                  <span data-i18n="hero.dossierBtn">All Skills &amp; Trophies</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 6 Interactive Pop-up Chips (Skills & Achievements) -->
+            <div class="portrait-chips" aria-label="Skills and achievements quick pop-ups">
+              <button class="float-chip chip-rt glass-pill" type="button" data-chip-action="award" data-award-idx="0">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                <span data-i18n="hero.chipTop">3rd Place · ITASE Fest 7.0</span>
+                <span class="chip-popover glass-surface" role="tooltip">
+                  <strong data-i18n="chip.itaseTitle">ITASE Fest 7.0 · Nov 2026</strong>
+                  <small data-i18n="chip.itaseDesc">ICT Business Development — Telkom Univ. Purwokerto. Click to inspect certificate.</small>
+                </span>
+              </button>
+
+              <button class="float-chip chip-rm glass-pill" type="button" data-chip-action="dossier" data-focus="skills">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+                <span>PLC · SCADA · IIoT</span>
+                <span class="chip-popover glass-surface" role="tooltip">
+                  <strong data-i18n="chip.autoTitle">Automation &amp; Control</strong>
+                  <small data-i18n="chip.autoDesc">PLC, HMI, SCADA, Modbus TCP, Control Systems, MES, CMMS</small>
+                </span>
+              </button>
+
+              <button class="float-chip chip-rb glass-pill" type="button" data-chip-action="dossier" data-focus="certs">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+                <span data-i18n="hero.chipCerts">6 Verified Certs</span>
+                <span class="chip-popover glass-surface" role="tooltip">
+                  <strong data-i18n="chip.certsTitle">6 Verified Certificates</strong>
+                  <small data-i18n="chip.certsDesc">Pemira HIMAMO, MP3 2026, LKMM-TD, PKL Mitsubishi (83), English (97), Japanese SKKNI (90)</small>
+                </span>
+              </button>
+
+              <button class="float-chip chip-lt glass-pill" type="button" data-chip-action="award" data-award-idx="1">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                <span data-i18n="hero.chipLt">1st Place · Esports 2025</span>
+                <span class="chip-popover glass-surface" role="tooltip">
+                  <strong data-i18n="chip.esportsTitle">Mobile Legends · 1st Winner</strong>
+                  <small data-i18n="chip.esportsDesc">Team Laskar Biru 24 — Desa Cinunuk, East Bandung. Click to view photo.</small>
+                </span>
+              </button>
+
+              <button class="float-chip chip-lm glass-pill" type="button" data-chip-action="dossier" data-focus="skills">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                <span>Python · Laravel · Kotlin</span>
+                <span class="chip-popover glass-surface" role="tooltip">
+                  <strong data-i18n="chip.webTitle">Backend &amp; Web Stack</strong>
+                  <small data-i18n="chip.webDesc">Python (FastAPI, Streamlit), Laravel, Kotlin (Ktor), Java, TypeScript, Next.js</small>
+                </span>
+              </button>
+
+              <button class="float-chip chip-lb glass-pill" type="button" data-chip-action="dossier" data-focus="skills">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/></svg>
+                <span>Arduino · ESP32 · YOLO</span>
+                <span class="chip-popover glass-surface" role="tooltip">
+                  <strong data-i18n="chip.aiTitle">Embedded &amp; Applied AI</strong>
+                  <small data-i18n="chip.aiDesc">Arduino Nano, ESP32 Mesh, PCB, Ultralytics YOLO, scikit-learn, SMOTE</small>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Stats Strip -->
+      <div class="stats-grid reveal" id="stats-grid" aria-label="Portfolio highlights"></div>
+    </section>
+
+    <div class="metal-divider container" aria-hidden="true">
+      <span class="chain-strand"></span>
+      <svg class="md-emblem" viewBox="0 0 64 56" fill="none">
+        <path d="M16 14 L20 4 L26 11 L32 2 L38 11 L44 4 L48 14 Z" fill="#2b0c10" stroke="#9ca3af" stroke-width="1.2" />
+        <path d="M16 25 C15 13 22 10 32 10 C42 10 49 13 48 25 C47 32 42 35 41 40 L39 47 H25 L23 40 C22 35 17 32 16 25 Z" fill="#d6ccc2" stroke="#180507" stroke-width="1.4" />
+        <ellipse cx="26" cy="26" rx="4.2" ry="3.7" fill="#0d0305" /><ellipse cx="38" cy="26" rx="4.2" ry="3.7" fill="#0d0305" />
+        <circle class="skull-eye" cx="26" cy="26" r="1.7" fill="#ef4444" /><circle class="skull-eye" cx="38" cy="26" r="1.7" fill="#ef4444" />
+        <path d="M32 30 L34.5 36 L32 35 L29.5 36 Z" fill="#0d0305" />
+        <path d="M27 42 H37 M29 40 V46 M32 40 V46 M35 40 V46" stroke="#180507" stroke-width="1.2" />
+      </svg>
+      <span class="chain-strand"></span>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="about.eyebrow">I · Manifesto &amp; Focus</span>
+        <h2 class="section-title" data-i18n="about.title">Engineering between shop floor &amp; software</h2>
+        <p class="section-subtitle" data-i18n="about.subtitle">Combining industrial control discipline with modern backend, web, and applied AI tooling.</p>
+      </div>
+
+      <div class="focus-grid reveal" id="focus-grid"></div>
+
+      <div class="about-layout reveal">
+        <article class="glass-card about-card">
+          <h3 class="card-heading" data-i18n="about.background">Background</h3>
+          <div id="about-paragraphs" class="about-copy"></div>
+        </article>
+
+        <article class="glass-card edu-card">
+          <h3 class="card-heading" data-i18n="about.education">Education</h3>
+          <div id="education-list" class="edu-list"></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="metal-divider container" aria-hidden="true">
+      <span class="chain-strand"></span>
+      <svg class="md-emblem wide" viewBox="0 0 88 52" fill="none">
+        <line x1="12" y1="44" x2="70" y2="14" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" />
+        <line x1="76" y1="44" x2="18" y2="14" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" />
+        <g transform="translate(70 14)"><circle r="7.5" fill="#2a0d11" stroke="#e7e5e4" stroke-width="1.3" /><path d="M0 -13 L2 -7 L-2 -7 Z M0 13 L2 7 L-2 7 Z M-13 0 L-7 2 L-7 -2 Z M13 0 L7 2 L7 -2 Z M9 -9 L4 -6.5 L6.5 -4 Z M-9 -9 L-6.5 -4 L-4 -6.5 Z M9 9 L6.5 4 L4 6.5 Z M-9 9 L-4 6.5 L-6.5 4 Z" fill="#e7e5e4" /><circle r="1.8" fill="#f97316" /></g>
+        <g transform="translate(18 14)"><circle r="7.5" fill="#2a0d11" stroke="#e7e5e4" stroke-width="1.3" /><path d="M0 -13 L2 -7 L-2 -7 Z M0 13 L2 7 L-2 7 Z M-13 0 L-7 2 L-7 -2 Z M13 0 L7 2 L7 -2 Z M9 -9 L4 -6.5 L6.5 -4 Z M-9 -9 L-6.5 -4 L-4 -6.5 Z M9 9 L6.5 4 L4 6.5 Z M-9 9 L-4 6.5 L-6.5 4 Z" fill="#e7e5e4" /><circle r="1.8" fill="#f97316" /></g>
+      </svg>
+      <span class="chain-strand"></span>
+    </div>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-head section-head-split reveal">
+        <div>
+          <span class="eyebrow" data-i18n="projects.eyebrow">II · Forged Systems</span>
+          <h2 class="section-title" data-i18n="projects.title">Projects &amp; Engineering Systems</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">Interactive motion previews tailored to each system. Click any card for full technical details and documentation.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar glass-surface reveal" id="project-filters" role="tablist" aria-label="Filter projects by category">
+        <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true"><span class="filter-label" data-i18n="filter.all">All</span><span class="filter-count" data-count-for="all">10</span></button>
+        <button class="filter-btn" type="button" data-filter="automation" role="tab" aria-selected="false"><span class="filter-label" data-i18n="filter.automation">Automation</span><span class="filter-count" data-count-for="automation">0</span></button>
+        <button class="filter-btn" type="button" data-filter="iot" role="tab" aria-selected="false"><span class="filter-label" data-i18n="filter.iot">IoT</span><span class="filter-count" data-count-for="iot">0</span></button>
+        <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false"><span class="filter-label" data-i18n="filter.web">Web &amp; API</span><span class="filter-count" data-count-for="web">0</span></button>
+        <button class="filter-btn" type="button" data-filter="ai" role="tab" aria-selected="false"><span class="filter-label" data-i18n="filter.ai">AI / ML</span><span class="filter-count" data-count-for="ai">0</span></button>
+        <button class="filter-btn" type="button" data-filter="hardware" role="tab" aria-selected="false"><span class="filter-label" data-i18n="filter.hardware">Hardware</span><span class="filter-count" data-count-for="hardware">0</span></button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <div class="metal-divider container" aria-hidden="true">
+      <span class="chain-strand"></span>
+      <svg class="md-emblem" viewBox="0 0 64 56" fill="none">
+        <path d="M16 14 L20 4 L26 11 L32 2 L38 11 L44 4 L48 14 Z" fill="#2b0c10" stroke="#9ca3af" stroke-width="1.2" />
+        <path d="M16 25 C15 13 22 10 32 10 C42 10 49 13 48 25 C47 32 42 35 41 40 L39 47 H25 L23 40 C22 35 17 32 16 25 Z" fill="#d6ccc2" stroke="#180507" stroke-width="1.4" />
+        <ellipse cx="26" cy="26" rx="4.2" ry="3.7" fill="#0d0305" /><ellipse cx="38" cy="26" rx="4.2" ry="3.7" fill="#0d0305" />
+        <circle class="skull-eye" cx="26" cy="26" r="1.7" fill="#ef4444" /><circle class="skull-eye" cx="38" cy="26" r="1.7" fill="#ef4444" />
+        <path d="M32 30 L34.5 36 L32 35 L29.5 36 Z" fill="#0d0305" />
+        <path d="M27 42 H37 M29 40 V46 M32 40 V46 M35 40 V46" stroke="#180507" stroke-width="1.2" />
+      </svg>
+      <span class="chain-strand"></span>
+    </div>
+
+    <!-- ACHIEVEMENTS & CERTIFICATIONS -->
+    <section id="achievements" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="ach.eyebrow">III · Trophies of Fire</span>
+        <h2 class="section-title" data-i18n="ach.title">Awards &amp; Certifications</h2>
+        <p class="section-subtitle" data-i18n="ach.subtitle">Competition milestones and verified credentials. Click any certificate or photo to inspect it full-screen.</p>
+      </div>
+
+      <div class="awards-grid reveal" id="awards-grid"></div>
+
+      <h3 class="sub-heading reveal" data-i18n="ach.certsHeading">Licenses &amp; Certifications</h3>
+      <div class="certs-grid reveal" id="certs-grid"></div>
+    </section>
+
+    <div class="metal-divider container" aria-hidden="true">
+      <span class="chain-strand"></span>
+      <svg class="md-emblem wide" viewBox="0 0 88 52" fill="none">
+        <line x1="12" y1="44" x2="70" y2="14" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" />
+        <line x1="76" y1="44" x2="18" y2="14" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" />
+        <g transform="translate(70 14)"><circle r="7.5" fill="#2a0d11" stroke="#e7e5e4" stroke-width="1.3" /><path d="M0 -13 L2 -7 L-2 -7 Z M0 13 L2 7 L-2 7 Z M-13 0 L-7 2 L-7 -2 Z M13 0 L7 2 L7 -2 Z M9 -9 L4 -6.5 L6.5 -4 Z M-9 -9 L-6.5 -4 L-4 -6.5 Z M9 9 L6.5 4 L4 6.5 Z M-9 9 L-4 6.5 L-6.5 4 Z" fill="#e7e5e4" /><circle r="1.8" fill="#f97316" /></g>
+        <g transform="translate(18 14)"><circle r="7.5" fill="#2a0d11" stroke="#e7e5e4" stroke-width="1.3" /><path d="M0 -13 L2 -7 L-2 -7 Z M0 13 L2 7 L-2 7 Z M-13 0 L-7 2 L-7 -2 Z M13 0 L7 2 L7 -2 Z M9 -9 L4 -6.5 L6.5 -4 Z M-9 -9 L-6.5 -4 L-4 -6.5 Z M9 9 L6.5 4 L4 6.5 Z M-9 9 L-4 6.5 L-6.5 4 Z" fill="#e7e5e4" /><circle r="1.8" fill="#f97316" /></g>
+      </svg>
+      <span class="chain-strand"></span>
+    </div>
+
+    <!-- ORGANIZATION & LEADERSHIP EXPERIENCE -->
+    <section id="organization" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="org.eyebrow">IV · Organization</span>
+        <h2 class="section-title" data-i18n="org.title">Organization &amp; Leadership Experience</h2>
+        <p class="section-subtitle" data-i18n="org.subtitle">Student governance, supervisory commissions, campus committees, and community leadership.</p>
+      </div>
+
+      <div class="exp-grid reveal" id="timeline-leadership"></div>
+    </section>
+
+    <div class="metal-divider container" aria-hidden="true">
+      <span class="chain-strand"></span>
+      <svg class="md-emblem" viewBox="0 0 64 56" fill="none">
+        <path d="M16 14 L20 4 L26 11 L32 2 L38 11 L44 4 L48 14 Z" fill="#2b0c10" stroke="#9ca3af" stroke-width="1.2" />
+        <path d="M16 25 C15 13 22 10 32 10 C42 10 49 13 48 25 C47 32 42 35 41 40 L39 47 H25 L23 40 C22 35 17 32 16 25 Z" fill="#d6ccc2" stroke="#180507" stroke-width="1.4" />
+        <ellipse cx="26" cy="26" rx="4.2" ry="3.7" fill="#0d0305" /><ellipse cx="38" cy="26" rx="4.2" ry="3.7" fill="#0d0305" />
+        <circle class="skull-eye" cx="26" cy="26" r="1.7" fill="#ef4444" /><circle class="skull-eye" cx="38" cy="26" r="1.7" fill="#ef4444" />
+        <path d="M32 30 L34.5 36 L32 35 L29.5 36 Z" fill="#0d0305" />
+        <path d="M27 42 H37 M29 40 V46 M32 40 V46 M35 40 V46" stroke="#180507" stroke-width="1.2" />
+      </svg>
+      <span class="chain-strand"></span>
+    </div>
+
+    <!-- WORK & INTERNSHIP EXPERIENCE -->
+    <section id="work-experience" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="work.eyebrow">V · Field &amp; Industry</span>
+        <h2 class="section-title" data-i18n="work.title">Work &amp; Internship Experience</h2>
+        <p class="section-subtitle" data-i18n="work.subtitle">Authorized automotive workshop internship, warehouse operations, logistics, retail, and direct sales roles.</p>
+      </div>
+
+      <div class="exp-grid reveal" id="timeline-work"></div>
+    </section>
+
+    <div class="metal-divider container" aria-hidden="true">
+      <span class="chain-strand"></span>
+      <svg class="md-emblem wide" viewBox="0 0 88 52" fill="none">
+        <line x1="12" y1="44" x2="70" y2="14" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" />
+        <line x1="76" y1="44" x2="18" y2="14" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" />
+        <g transform="translate(70 14)"><circle r="7.5" fill="#2a0d11" stroke="#e7e5e4" stroke-width="1.3" /><path d="M0 -13 L2 -7 L-2 -7 Z M0 13 L2 7 L-2 7 Z M-13 0 L-7 2 L-7 -2 Z M13 0 L7 2 L7 -2 Z M9 -9 L4 -6.5 L6.5 -4 Z M-9 -9 L-6.5 -4 L-4 -6.5 Z M9 9 L6.5 4 L4 6.5 Z M-9 9 L-4 6.5 L-6.5 4 Z" fill="#e7e5e4" /><circle r="1.8" fill="#f97316" /></g>
+        <g transform="translate(18 14)"><circle r="7.5" fill="#2a0d11" stroke="#e7e5e4" stroke-width="1.3" /><path d="M0 -13 L2 -7 L-2 -7 Z M0 13 L2 7 L-2 7 Z M-13 0 L-7 2 L-7 -2 Z M13 0 L7 2 L7 -2 Z M9 -9 L4 -6.5 L6.5 -4 Z M-9 -9 L-6.5 -4 L-4 -6.5 Z M9 9 L6.5 4 L4 6.5 Z M-9 9 L-4 6.5 L-6.5 4 Z" fill="#e7e5e4" /><circle r="1.8" fill="#f97316" /></g>
+      </svg>
+      <span class="chain-strand"></span>
+    </div>
+
+    <!-- SKILLS & LANGUAGES -->
+    <section id="skills" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="skills.eyebrow">VI · Arsenal</span>
+        <h2 class="section-title" data-i18n="skills.title">Skills &amp; Languages</h2>
+        <p class="section-subtitle" data-i18n="skills.subtitle">Core technical capabilities spanning OT control hardware, software systems, and multilingual communication.</p>
+      </div>
+
+      <div class="skills-layout reveal">
+        <div class="skills-groups" id="skills-groups"></div>
+        <aside class="glass-card lang-card">
+          <h3 class="card-heading" data-i18n="skills.languages">Languages</h3>
+          <div id="languages-list" class="languages-list"></div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="metal-divider container" aria-hidden="true">
+      <span class="chain-strand"></span>
+      <svg class="md-emblem" viewBox="0 0 64 56" fill="none">
+        <path d="M16 14 L20 4 L26 11 L32 2 L38 11 L44 4 L48 14 Z" fill="#2b0c10" stroke="#9ca3af" stroke-width="1.2" />
+        <path d="M16 25 C15 13 22 10 32 10 C42 10 49 13 48 25 C47 32 42 35 41 40 L39 47 H25 L23 40 C22 35 17 32 16 25 Z" fill="#d6ccc2" stroke="#180507" stroke-width="1.4" />
+        <ellipse cx="26" cy="26" rx="4.2" ry="3.7" fill="#0d0305" /><ellipse cx="38" cy="26" rx="4.2" ry="3.7" fill="#0d0305" />
+        <circle class="skull-eye" cx="26" cy="26" r="1.7" fill="#ef4444" /><circle class="skull-eye" cx="38" cy="26" r="1.7" fill="#ef4444" />
+        <path d="M32 30 L34.5 36 L32 35 L29.5 36 Z" fill="#0d0305" />
+        <path d="M27 42 H37 M29 40 V46 M32 40 V46 M35 40 V46" stroke="#180507" stroke-width="1.2" />
+      </svg>
+      <span class="chain-strand"></span>
+    </div>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="gallery.eyebrow">VII · Archives</span>
+        <h2 class="section-title" data-i18n="gallery.title">Lab, Systems &amp; Moments</h2>
+        <p class="section-subtitle" data-i18n="gallery.subtitle">Real builds, dashboards, certificates, and competition memories.</p>
+      </div>
+
+      <div class="gallery-grid reveal" id="gallery-grid"></div>
+    </section>
+
+    <div class="metal-divider container" aria-hidden="true">
+      <span class="chain-strand"></span>
+      <svg class="md-emblem wide" viewBox="0 0 88 52" fill="none">
+        <line x1="12" y1="44" x2="70" y2="14" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" />
+        <line x1="76" y1="44" x2="18" y2="14" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" />
+        <g transform="translate(70 14)"><circle r="7.5" fill="#2a0d11" stroke="#e7e5e4" stroke-width="1.3" /><path d="M0 -13 L2 -7 L-2 -7 Z M0 13 L2 7 L-2 7 Z M-13 0 L-7 2 L-7 -2 Z M13 0 L7 2 L7 -2 Z M9 -9 L4 -6.5 L6.5 -4 Z M-9 -9 L-6.5 -4 L-4 -6.5 Z M9 9 L6.5 4 L4 6.5 Z M-9 9 L-4 6.5 L-6.5 4 Z" fill="#e7e5e4" /><circle r="1.8" fill="#f97316" /></g>
+        <g transform="translate(18 14)"><circle r="7.5" fill="#2a0d11" stroke="#e7e5e4" stroke-width="1.3" /><path d="M0 -13 L2 -7 L-2 -7 Z M0 13 L2 7 L-2 7 Z M-13 0 L-7 2 L-7 -2 Z M13 0 L7 2 L7 -2 Z M9 -9 L4 -6.5 L6.5 -4 Z M-9 -9 L-6.5 -4 L-4 -6.5 Z M9 9 L6.5 4 L4 6.5 Z M-9 9 L-4 6.5 L-6.5 4 Z" fill="#e7e5e4" /><circle r="1.8" fill="#f97316" /></g>
+      </svg>
+      <span class="chain-strand"></span>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="contact-card glass-card reveal">
+        <div class="contact-glow" aria-hidden="true"></div>
+        <div class="contact-lucifer-bg" id="contact-lucifer-bg" aria-hidden="true">
+          <div class="contact-lucifer-inner">
+            <img src="assets/img/lucifer-ref.webp" alt="" loading="lazy" decoding="async" />
+            <div class="contact-lucifer-glint"></div>
+          </div>
+        </div>
+        <span class="eyebrow" data-i18n="contact.eyebrow">VIII · Summon</span>
+        <h2 class="contact-title" data-i18n="contact.title">Let’s build something reliable together</h2>
+        <p class="contact-text" data-i18n="contact.text">Open to internships and collaborations in industrial automation, embedded systems, IoT, and full-stack / backend engineering.</p>
+
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copy-email-btn" type="button">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            <span id="contact-email-label">aryo.dwiputra129@gmail.com</span>
+          </button>
+          <a href="#" id="contact-whatsapp" class="btn btn-glass" target="_blank" rel="noopener noreferrer">
+            <span>WhatsApp</span>
+          </a>
+          <a href="#" id="contact-linkedin" class="btn btn-glass" target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+          </a>
+          <a href="#" id="contact-github" class="btn btn-glass" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+          </a>
+        </div>
+
+        <div class="contact-links-row" id="contact-extra-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>&copy; <span id="footer-year"></span> Raden Aryo Dwiputra Permana · <span data-i18n="footer.synced">Synced with LinkedIn &amp; GitHub</span></p>
+    <a href="#hero" class="back-top" data-i18n="footer.top">Back to top ↑</a>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog glass-surface">
+      <button class="icon-btn modal-close" id="modal-close" type="button" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="modal-media" id="modal-media"></div>
+      <div class="modal-body">
+        <div class="modal-meta" id="modal-meta"></div>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-subtitle" id="modal-subtitle"></p>
+        <p class="modal-desc" id="modal-desc"></p>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+        <div class="chip-list" id="modal-stack"></div>
+        <div class="modal-links" id="modal-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- IMAGE LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="icon-btn lb-close" id="lb-close" type="button" aria-label="Close preview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="icon-btn lb-nav lb-prev" id="lb-prev" type="button" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="" />
+      <figcaption id="lb-caption"></figcaption>
+      <div class="lb-counter mono" id="lb-counter"></div>
+    </figure>
+    <button class="icon-btn lb-nav lb-next" id="lb-next" type="button" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <!-- PROFILE ARSENAL & TROPHIES POP-UP MODAL -->
+  <div class="modal-backdrop" id="dossier-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dossier-title">
+    <div class="modal-dialog dossier-dialog glass-surface">
+      <button class="icon-btn modal-close" id="dossier-close" type="button" aria-label="Close arsenal modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="dossier-head">
+        <span class="eyebrow" data-i18n="dossier.eyebrow">PROFILE DOSSIER</span>
+        <h3 class="modal-title" id="dossier-title" data-i18n="dossier.title">All Skills &amp; Achievements</h3>
+        <p class="modal-subtitle" data-i18n="dossier.subtitle">Complete technical arsenal, competition trophies, verified credentials, and languages.</p>
+      </div>
+      <div class="dossier-body" id="dossier-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast glass-surface" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

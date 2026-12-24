@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0609" />
+      <stop offset="55%" stop-color="#090304" />
+      <stop offset="100%" stop-color="#2b080c" />
+    </linearGradient>
+    <linearGradient id="rimFire" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="50%" stop-color="#dc2626" />
+      <stop offset="100%" stop-color="#7f1d1d" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bgMetal)" />
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="url(#rimFire)" stroke-width="2.5" />
+  <path d="M16 14 L23 21 L20 22 Z M48 14 L41 21 L44 22 Z" fill="#ef4444" opacity="0.9" />
+  <path d="M32 8 L35 14 L32 18 L29 14 Z" fill="#f97316" />
+  <text x="32" y="45" text-anchor="middle" fill="#f5efe6" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" letter-spacing="0.5">RA</text>
+</svg>
