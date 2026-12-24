@@ -408,6 +408,8 @@
     DATA.awards.map((a, i) => ({ ...a, ...(langPack()?.awards?.[i] || {}) }));
   const getCertifications = () =>
     DATA.certifications.map((c, i) => ({ ...c, ...(langPack()?.certifications?.[i] || {}) }));
+  const getPublications = () =>
+    (DATA.publications || []).map((p, i) => ({ ...p, ...(langPack()?.publications?.[i] || {}) }));
   const getTimeline = (kind) =>
     DATA[kind].map((it, i) => ({ ...it, ...(langPack()?.[kind]?.[i] || {}) }));
   const getSkills = () =>
@@ -663,6 +665,33 @@
       el.addEventListener("click", open);
       el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
     });
+
+    const pubsGrid = $("#pubs-grid");
+    if (pubsGrid) {
+      const pubs = getPublications();
+      pubsGrid.innerHTML = pubs
+        .map(
+          (p) => `
+          <article class="glass-card pub-card">
+            <div class="pub-top">
+              <span class="pub-badge">${ICONS.cert}<span>${esc(p.role)}</span></span>
+              <span class="tl-period">${esc(p.date)}</span>
+            </div>
+            <h4 class="pub-title">${esc(p.title)}</h4>
+            <div class="pub-subtitle">${esc(p.subtitle)}</div>
+            <div class="pub-journal">${esc(p.journal)} · ${esc(p.meta)} · <span class="mono">DOI: ${esc(p.doi)}</span></div>
+            <p class="pub-summary">${esc(p.summary)}</p>
+            <div class="chip-list">
+              ${(p.tags || []).map((tag) => `<span class="chip">${esc(tag)}</span>`).join("")}
+            </div>
+            <div class="pub-actions">
+              <a class="btn btn-primary btn-sm" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(t("pub.readArticle"))}</span>${ICONS.external}</a>
+              ${p.pdfUrl ? `<a class="btn btn-glass btn-sm" href="${esc(p.pdfUrl)}" target="_blank" rel="noopener noreferrer"><span>${esc(t("pub.downloadPdf"))}</span>${ICONS.external}</a>` : ""}
+            </div>
+          </article>`
+        )
+        .join("");
+    }
   }
 
   function renderTimeline(kind, containerId, isWork = false) {
@@ -885,8 +914,19 @@
     if (!body) return;
     const awards = getAwards();
     const certs = getCertifications();
+    const pubs = getPublications();
     const skills = getSkills();
     const langs = getLanguages();
+
+    const pubsHtml = pubs
+      .map(
+        (p) => `
+        <a class="dossier-card clickable" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">
+          <h4>${esc(p.title)}</h4>
+          <p>${esc(p.journal)} · ${esc(p.meta)} (${esc(p.date)}) · DOI: ${esc(p.doi)}</p>
+        </a>`
+      )
+      .join("");
 
     const awardsHtml = awards
       .map(
@@ -930,6 +970,10 @@
       <div id="dossier-sec-certs">
         <div class="dossier-section-title">${esc(t("dossier.certsTitle"))}</div>
         <div class="dossier-grid">${certsHtml}</div>
+      </div>
+      <div id="dossier-sec-pubs">
+        <div class="dossier-section-title">${esc(t("dossier.pubsTitle"))}</div>
+        <div class="dossier-grid">${pubsHtml}</div>
       </div>
       <div id="dossier-sec-skills">
         <div class="dossier-section-title">${esc(t("dossier.skillsTitle"))}</div>

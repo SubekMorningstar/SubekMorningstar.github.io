@@ -354,6 +354,23 @@ window.PORTFOLIO = {
     },
   ],
 
+  publications: [
+    {
+      title: "Hubungan Perilaku Konsumsi Kopi Kekinian Dengan Tingkat Pengeluaran Mahasiswa",
+      subtitle: "Relationship Between Trendy Coffee Consumption Behavior and University Student Expenditure Levels",
+      role: "Co-Author · Politeknik Manufaktur Bandung",
+      journal: "Indonesian Journal of Innovation Multidisipliner Research (IJIM)",
+      meta: "Vol. 4, No. 4, pp. 4594–4606 · ISSN 3025-0994",
+      date: "Nov 2026",
+      doi: "10.69693/ijim.v4i4.3405",
+      url: "https://multidisipliner.org/ijim/article/view/3405",
+      pdfUrl: "https://multidisipliner.org/ijim/article/download/3405/2774",
+      summary:
+        "Quantitative associative cross-sectional study (n = 50 university students in Bandung, including Polman Bandung) examining the relationship between trendy coffee purchase frequency and monthly student expenditure using descriptive statistics and simple linear regression (p = 0.921, R² < 1%).",
+      tags: ["Quantitative Research", "Linear Regression", "Consumer Behavior", "Peer-Reviewed"],
+    },
+  ],
+
   experience: [
     {
       role: "Automotive Technician Intern",
@@ -490,6 +507,7 @@ window.PORTFOLIO = {
         "dossier.subtitle": "Complete technical arsenal, competition trophies, verified credentials, and languages.",
         "dossier.awardsTitle": "Competition Awards",
         "dossier.certsTitle": "Verified Certifications",
+        "dossier.pubsTitle": "Research Publications",
         "dossier.skillsTitle": "Technical Arsenal",
         "dossier.langsTitle": "Languages",
         "about.eyebrow": "I · Manifesto & Focus",
@@ -519,6 +537,9 @@ window.PORTFOLIO = {
         "ach.title": "Awards & Certifications",
         "ach.subtitle": "Competition milestones and verified credentials. Click any certificate or photo to inspect it full-screen.",
         "ach.certsHeading": "Licenses & Certifications",
+        "ach.pubsHeading": "Research Publications",
+        "pub.readArticle": "Read Article",
+        "pub.downloadPdf": "Journal PDF",
         "org.eyebrow": "IV · Organization",
         "org.title": "Organization & Leadership Experience",
         "org.subtitle": "Student governance, supervisory commissions, campus committees, and community leadership.",
@@ -609,6 +630,7 @@ window.PORTFOLIO = {
         "dossier.subtitle": "Arsenal teknis lengkap, trofi kejuaraan, sertifikasi terverifikasi, dan bahasa.",
         "dossier.awardsTitle": "Penghargaan & Trofi",
         "dossier.certsTitle": "Lisensi & Sertifikasi",
+        "dossier.pubsTitle": "Publikasi Ilmiah",
         "dossier.skillsTitle": "Semua Keahlian Teknis",
         "dossier.langsTitle": "Bahasa",
         "about.eyebrow": "I · Manifesto & Fokus",
@@ -638,6 +660,9 @@ window.PORTFOLIO = {
         "ach.title": "Penghargaan & Sertifikasi",
         "ach.subtitle": "Pencapaian lomba dan sertifikasi terverifikasi. Klik sertifikat atau foto untuk melihat ukuran penuh.",
         "ach.certsHeading": "Lisensi & Sertifikasi",
+        "ach.pubsHeading": "Publikasi Ilmiah",
+        "pub.readArticle": "Baca Artikel",
+        "pub.downloadPdf": "PDF Jurnal",
         "org.eyebrow": "IV · Organisasi",
         "org.title": "Pengalaman Organisasi",
         "org.subtitle": "Kepemimpinan mahasiswa, komisi pengawasan, kepanitiaan kampus, dan organisasi kepemudaan.",
@@ -860,6 +885,17 @@ window.PORTFOLIO = {
           issuer: "PT Srikandi Diamond Motors (Mitsubishi Motor) · SMK Igasar Pindad",
           date: "Jul – Sep 2022",
           credential: "Predikat: Baik · Nilai Evaluasi 83",
+        },
+      ],
+      publications: [
+        {
+          subtitle: "Hubungan antara frekuensi pembelian kopi kekinian dan total pengeluaran bulanan mahasiswa",
+          role: "Penulis Bersama · Politeknik Manufaktur Bandung",
+          meta: "Vol. 4, No. 4, hlm. 4594–4606 · ISSN 3025-0994",
+          date: "Nov 2026",
+          summary:
+            "Penelitian kuantitatif asosiatif potong lintang (n = 50 mahasiswa di Kota Bandung, termasuk Polman Bandung) yang menganalisis hubungan frekuensi pembelian kopi kekinian dengan pengeluaran bulanan menggunakan statistik deskriptif dan regresi linear sederhana (p = 0,921, R² < 1%).",
+          tags: ["Penelitian Kuantitatif", "Regresi Linear", "Perilaku Konsumen", "Jurnal Ilmiah"],
         },
       ],
       leadership: [
