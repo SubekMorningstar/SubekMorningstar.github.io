@@ -424,7 +424,7 @@ window.PORTFOLIO = {
   leadership: [
     {
       role: "Head of Supervisory Commission 2",
-      org: "HIMAMO — Automation Manufacturing & Mechatronics Engineering Student Association",
+      org: "Majelis Tinggi Himpunan HIMAMO — Automation Manufacturing & Mechatronics Engineering Student Association",
       period: "2026 – Present",
       points: [
         "Supervise all association work programs for alignment with AD/ART, MoU and SOPs",
@@ -445,7 +445,7 @@ window.PORTFOLIO = {
       image: "assets/img/cert-pemira.webp",
       points: ["Led every stage of the association election, drafted election bylaws and structured supporting bodies"],
     },
-    { role: "Junior Staff, Supervisory Commission 2", org: "HIMAMO", period: "2025 – 2026" },
+    { role: "Junior Staff, Supervisory Commission 2", org: "Majelis Tinggi Himpunan HIMAMO", period: "2025 – 2026" },
     { role: "Disciplinary Commission — Cadre Program", org: "HIMAMO", period: "2025 – 2026" },
     { role: "Field Coordinator", org: "Karang Taruna", period: "2025" },
     { role: "Vice Head of Event Division (Panhut 2024)", org: "Karang Taruna", period: "2024" },
@@ -935,7 +935,7 @@ window.PORTFOLIO = {
       leadership: [
         {
           role: "Kepala Komisi 2 Pengawasan",
-          org: "HIMAMO — Himpunan Mahasiswa Teknik Otomasi Manufaktur dan Mekatronika",
+          org: "Majelis Tinggi Himpunan HIMAMO — Himpunan Mahasiswa Teknik Otomasi Manufaktur dan Mekatronika",
           period: "2026 – Saat ini",
           points: [
             "Mengawasi seluruh program kerja himpunan agar sesuai AD/ART, MoU, dan SOP",
@@ -958,7 +958,7 @@ window.PORTFOLIO = {
             "Memimpin seluruh tahapan pemilihan raya himpunan, menyusun aturan pemilihan, dan membentuk badan pendukung",
           ],
         },
-        { role: "Staf Muda Komisi 2 Pengawasan", org: "HIMAMO", period: "2025 – 2026" },
+        { role: "Staf Muda Komisi 2 Pengawasan", org: "Majelis Tinggi Himpunan HIMAMO", period: "2025 – 2026" },
         { role: "Komisi Disiplin — Program Kaderisasi", org: "HIMAMO", period: "2025 – 2026" },
         { role: "Koordinator Lapangan", org: "Karang Taruna", period: "2025" },
         { role: "Wakil Ketua Divisi Acara (Panhut 2024)", org: "Karang Taruna", period: "2024" },
