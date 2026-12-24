@@ -40,7 +40,7 @@ window.PORTFOLIO = {
   },
 
   stats: [
-    { value: 10, suffix: "", label: "Projects built" },
+    { value: 11, suffix: "", label: "Projects built" },
     { value: 2, suffix: "", label: "Competition awards" },
     { value: 6, suffix: "", label: "Certifications" },
     { value: 7, suffix: "", label: "Leadership roles" },
@@ -114,6 +114,29 @@ window.PORTFOLIO = {
       stack: ["Python", "FastAPI", "Laravel", "PHP", "Blade", "Vite"],
       links: [{ label: "GitHub", url: "https://github.com/SubekMorningstar/cmms-sentinel" }],
       images: ["assets/img/proj-cmms-dashboard.webp"],
+    },
+    {
+      id: "kopigrade",
+      title: "KopiGrade",
+      subtitle: "AI Arabica Coffee Bean Quality Grading",
+      year: "2026",
+      categories: ["ai", "web"],
+      visual: "vision",
+      featured: true,
+      description:
+        "Mobile-first AI web application for automated quality grading of green Arabica coffee beans into 4 grades (Premium, Longberry, Peaberry, Defect). Combines a YOLO11s multi-bean detector on ONNX Runtime with a from-scratch custom CNN + analytical Grad-CAM XAI engine (TFLite), morphological & color analysis, sequential Lot/Batch Grading, CSV export, and printable A4 reports.",
+      highlights: [
+        "YOLO11s multi-bean detector: mAP@50 97.08% & mAP@50–95 96.14% (ONNX Runtime)",
+        "Custom CNN + analytical Grad-CAM XAI: 95.83% accuracy & Macro F1 0.9581 (TFLite)",
+        "WebRTC camera, Lot/Batch Grading, Excel CSV export & A4 inspection reports",
+      ],
+      stack: ["YOLO11s", "ONNX Runtime", "TFLite", "Flask", "WebRTC", "SQLite"],
+      links: [],
+      badge: "Private repository",
+      images: [
+        "assets/img/proj-kopigrade-showcase.webp",
+        "assets/img/proj-kopigrade-xai.webp",
+      ],
     },
     {
       id: "line-follower",
@@ -446,8 +469,8 @@ window.PORTFOLIO = {
   skills: [
     { group: "Automation & SCADA", items: ["PLC", "HMI", "SCADA", "Modbus TCP", "Control Systems", "MES", "CMMS"] },
     { group: "Embedded & IoT", items: ["Arduino Nano", "ESP32 Mesh", "Embedded Systems", "IIoT", "Data Acquisition", "Sensors", "PCB"] },
-    { group: "Languages & Frameworks", items: ["Python", "FastAPI", "Streamlit", "PHP", "Laravel", "CodeIgniter", "Kotlin", "Ktor", "Java", "TypeScript", "Next.js", "Tailwind CSS"] },
-    { group: "Data & AI", items: ["Machine Learning", "scikit-learn", "SMOTE", "Ultralytics YOLO", "Big Data", "SQL", "NoSQL"] },
+    { group: "Languages & Frameworks", items: ["Python", "FastAPI", "Flask", "Streamlit", "PHP", "Laravel", "CodeIgniter", "Kotlin", "Ktor", "Java", "TypeScript", "Next.js", "Tailwind CSS"] },
+    { group: "Data & AI", items: ["Machine Learning", "scikit-learn", "SMOTE", "Ultralytics YOLO", "ONNX Runtime", "TFLite", "Big Data", "SQL", "NoSQL"] },
     { group: "Tools & Infrastructure", items: ["Git", "GitHub", "Docker", "Cloudflare Workers", "WebRTC", "Vite", "REST APIs", "Computer Networking", "Information Security"] },
     { group: "Automotive & Leadership", items: ["Light Vehicle Maintenance", "Workshop Safety (K3)", "Leadership", "Team Management", "Oversight & Discipline", "Event Management", "Field Coordination"] },
   ],
@@ -747,6 +770,17 @@ window.PORTFOLIO = {
             "Registri aset dan manajemen work order pemeliharaan",
             "Microservice FastAPI terintegrasi dengan Laravel",
             "Dirancang untuk pencatatan pemeliharaan yang terstruktur dan dapat diaudit",
+          ],
+        },
+        kopigrade: {
+          subtitle: "Penilaian Mutu Biji Kopi Arabika Berbasis AI",
+          badge: "Repositori privat",
+          description:
+            "Aplikasi web AI mobile-first untuk penilaian otomatis mutu biji kopi Arabika hijau ke dalam 4 kelas (Premium, Longberry, Peaberry, Defect). Menggabungkan detektor multi-biji YOLO11s di ONNX Runtime dengan CNN kustom + Grad-CAM XAI (TFLite), analisis morfologi & warna, Mode Lot/Batch, ekspor CSV Excel, dan laporan cetak A4.",
+          highlights: [
+            "Detektor multi-biji YOLO11s: mAP@50 97,08% & mAP@50–95 96,14% (ONNX Runtime)",
+            "CNN kustom + Grad-CAM XAI: akurasi 95,83% & Macro F1 0,9581 (TFLite)",
+            "Kamera WebRTC, Mode Lot/Batch, ekspor CSV Excel & laporan inspeksi A4",
           ],
         },
         "line-follower": {
